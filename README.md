@@ -1,4 +1,4 @@
-![Flame Story · CoopChaos](docs/cover.svg)
+![Flame Story · CoopChaos](docs/cover.png)
 
 <div align="center">
 
