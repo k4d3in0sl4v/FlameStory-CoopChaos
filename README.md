@@ -8,26 +8,26 @@
 
 # Flame Story · CoopChaos
 
-Синхронізовані ефекти для кооперативної гри. Хост керує сеансом хаосу, а учасники отримують події через SA:COOP.
+Run synchronized chaos effects in co-op. The host selects the effects and sets the interval. Guests receive events through SA:COOP.
 
-**[Завантажити всі 4 моди](https://github.com/k4d3in0sl4v/FlameStory-COOP/raw/refs/heads/main/downloads/FlameStory-Suite-0.3.zip)** &nbsp; · &nbsp; [Лише CoopChaos](https://github.com/k4d3in0sl4v/FlameStory-CoopChaos/raw/refs/heads/main/downloads/FlameStory-CoopChaos.zip) &nbsp; · &nbsp; [Контрольні суми](downloads/SHA256SUMS.txt)
+**[Download all four mods](https://github.com/k4d3in0sl4v/FlameStory-COOP/raw/refs/heads/main/downloads/FlameStory-Suite-0.3.zip)** &nbsp; · &nbsp; [CoopChaos only](https://github.com/k4d3in0sl4v/FlameStory-CoopChaos/raw/refs/heads/main/downloads/FlameStory-CoopChaos.zip) &nbsp; · &nbsp; [Checksums](downloads/SHA256SUMS.txt)
 
-> **Сумісність** · Windows x86 · Flame Story 1.7 · SA:COOP 0.3.5 · протокол 67
+> **Compatibility** · Windows x86 · Flame Story 1.7 · SA:COOP 0.3.5 · Protocol 67
 
-## Встановлення
+## Installation
 
-Для першого встановлення виберіть **усі 4 моди**. Окремий ZIP призначений для оновлення компонента. Меню потребує MoonLoader з Lua 5.1, CoopHub, CoopSave і CoopChaos одночасно.
+For a first installation, choose **Download all four mods**. Use the individual ZIP to update this component. The menu requires MoonLoader with Lua 5.1 and all three modules installed together — CoopHub, CoopSave and CoopChaos.
 
-Закрийте гру, зробіть резервну копію й розпакуйте ZIP у папку з `gta-sa.exe` на кожному ПК. 
+Close the game, back up the files you’ll replace and extract the ZIP into the folder containing `gta-sa.exe` on every PC.
 
-## Як користуватися
+## Running a chaos session
 
-1. Підключіть усіх учасників до сервера й відкрийте вкладку хаосу через **CoopHub** або **F10** за стандартних налаштувань.
-2. На боці хоста виберіть ефекти та інтервал, потім запустіть сеанс.
-3. Якщо ефекти не збігаються, перевірте версії бібліотеки на всіх ПК та запис `channel 249 registered` у `CoopChaos/status.log`.
+1. Connect everyone to the server. Open the Chaos tab in **CoopHub** or press **F10** with the default controls.
+2. On the host PC, choose the effects and interval, then start the session.
+3. If effects differ between players, check that everyone has the same library version. Look for `channel 249 registered` in `CoopChaos/status.log`.
 
-[Переглянути український каталог ефектів](install/CoopChaos/Effects-UA.tsv) · [Реалізація ефектів](src/effects.h)
+[Effect catalog in Ukrainian](install/CoopChaos/Effects-UA.tsv) · [Effect implementation](src/effects.h)
 
 ---
 
-[Файли для гри](install/) · [Вихідний код](src/) · [Архів першої публікації](archive/)
+[Game files](install/) · [Source code](src/) · [Original release archive](archive/)
